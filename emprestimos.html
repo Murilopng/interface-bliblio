@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="paginainicio">
+        <div class="img">
+        </div>
+        <h1>Emprestimos</h1>
+        <div class="buttons">
+            <ul id="lista-emprestimos">
+            
+            </ul>
+            <h2>Criar Novo Empréstimo</h2>
+            <button onclick="carregarEmprestimos()">Carregar Todos</button>
+            <ul id="lista-emprestimos"></ul>
+            <form onsubmit="criarEmprestimo(event)">
+                <input type="number" id="livro-id" placeholder="ID do Livro" required>
+                <input type="text" id="pessoa" placeholder="Nome da Pessoa" required>
+                <button type="submit">Criar</button>
+            </form>
+            <button class="click" onclick="window.location.href='index.html'"><img src="pearl.webp" class="icon">voltar</button>
+        </div>
+    </div>
+</body>
+<script src="emprestimos.js"></script>
+</html>

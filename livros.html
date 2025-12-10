@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="paginainicio">
+        <div class="img">
+        </div>
+        <h1>Livros</h1>
+        <div class="buttons">
+            <h1>Lista de Livros</h1>
+            <button onclick="carregarLivros()">Carregar Todos</button>
+            <ul id="lista-livros"></ul>
+
+            <h2>Cadastrar Novo Livro</h2>
+            <form onsubmit="criarLivro(event)">
+                <input type="text" id="titulo" placeholder="Título" required>
+                <input type="text" id="autor" placeholder="Autor" required>
+                <button type="submit">Cadastrar</button>
+            </form>
+            <button class="click" onclick="window.location.href='index.html'"><img src="pearl.webp" class="icon">voltar</button>
+        </div>
+    </div>
+</body>
+<script src="livros.js"></script>
+</html>
